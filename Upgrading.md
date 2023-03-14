@@ -1,0 +1,2 @@
+- [From SolidusPayplaBraintree 1.x to SolidusBraintree 2.x](https://github.com/solidusio/solidus_braintree/wiki/Upgrading-from-SolidusPaypalBraintree-To-SolidusBraintree)
+- [From SolidusBraintree 1.x to SolidusBraintree 2.x](https://github.com/solidusio/solidus_braintree/wiki/Upgrading-from-SolidusBraintree-1.x-to-SolidusBraintree-2.0)
