@@ -1,1 +1,18 @@
-Fill me in! :) 
+We decided to rename SolidusPaypalBraintree to SolidusBraintree to reflect the extension's content.
+
+If you are using SolidusPaypalBraintree, there is a clear upgrade path to migrate to the new extension. Here are the steps:
+
+
+Take note that for now we are keeping the solidus_paypal_braintree prefix for SolidusBraintree database tables. Renaming tables can be a potentially risky operation, and we wanted to reduce the friction in updating to v2.0.0. For details, please see https://github.com/solidusio/solidus_braintree/issues/101.
+
+
+
+
+
+### Note on the rename
+
+The original name of this extension, SolidusPaypalBraintre, was unfortunate. It's true that Braintree it's a PayPal product, and you can pay with PayPal via Braintree with this extension, but this name is confusing because it's not clear what you are installing exactly.
+
+On top of that, we already had a SolidusBraintree extension, which has been deprecated. The name also differentiates it from the official Solidus PayPal extension, SolidusPaypalCommercePlatform.
+
+To reconcile this mess, we decided to deprecate SolidusPaypalBraintree and move it into SolidusBraintree.  
