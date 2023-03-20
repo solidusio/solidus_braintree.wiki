@@ -13,7 +13,7 @@ If you are using SolidusPaypalBraintree, there is a clear upgrade path to migrat
 6. Now that you don't have references to `SolidusPaypalBraintree` or `solidus_paypal_braintree` in your codebase, you can change `gem 'solidus_braintree', '~> 2.0.0', require: 'solidus_paypal_braintree'` to `gem 'solidus_paypal_braintree', ~> 2.0` in your Gemfile.
 
 
-## Note on the rename
+### Note on the rename
 
 The original name of this extension, SolidusPaypalBraintree, was unfortunate. It's true that Braintree it's a PayPal product, and you can pay with PayPal via Braintree with this extension, but this name is confusing because it's not clear what you are installing exactly.
 
